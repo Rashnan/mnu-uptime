@@ -4,13 +4,13 @@
     "url": "https://mnu.edu.mv",
     "icon": "https://icons.duckduckgo.com/ip3/mnu.edu.mv.ico",
     "slug": "mnu",
-    "status": "up",
+    "status": "down",
     "uptime": "98.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.57%",
+    "uptimeDay": "98.90%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "91.54%",
     "uptimeYear": "98.44%",
-    "time": 3999,
+    "time": 4003,
     "timeDay": 2853,
     "timeWeek": 2850,
     "timeMonth": 3536,
@@ -54,7 +54,8 @@
       "2026-12-12": 488,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 323
+      "2026-12-09": 323,
+      "2026-12-26": 16
     }
   },
   {
@@ -62,13 +63,13 @@
     "url": "https://moodle.mnu.edu.mv",
     "icon": "https://icons.duckduckgo.com/ip3/moodle.mnu.edu.mv.ico",
     "slug": "moodle-latest-term",
-    "status": "up",
+    "status": "down",
     "uptime": "97.27%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "89.61%",
+    "uptimeDay": "99.23%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "89.58%",
     "uptimeYear": "96.76%",
-    "time": 2836,
+    "time": 2837,
     "timeDay": 2775,
     "timeWeek": 2959,
     "timeMonth": 3316,
@@ -109,7 +110,8 @@
       "2026-12-12": 488,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 323
+      "2026-12-09": 323,
+      "2026-12-26": 11
     }
   },
   {
@@ -117,13 +119,13 @@
     "url": "https://selfservice.mnu.edu.mv/Default",
     "icon": "https://icons.duckduckgo.com/ip3/selfservice.mnu.edu.mv.ico",
     "slug": "self-service",
-    "status": "up",
+    "status": "down",
     "uptime": "98.65%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "88.04%",
-    "uptimeYear": "98.53%",
-    "time": 2642,
+    "uptimeDay": "99.47%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "88.03%",
+    "uptimeYear": "98.52%",
+    "time": 2644,
     "timeDay": 4904,
     "timeWeek": 2716,
     "timeMonth": 2940,
@@ -149,7 +151,8 @@
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 322
+      "2026-12-09": 322,
+      "2026-12-26": 8
     }
   },
   {
@@ -157,13 +160,13 @@
     "url": "https://exam.mnu.edu.mv",
     "icon": "https://icons.duckduckgo.com/ip3/exam.mnu.edu.mv.ico",
     "slug": "exam-portal",
-    "status": "up",
+    "status": "down",
     "uptime": "90.25%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.57%",
-    "uptimeYear": "89.98%",
-    "time": 3550,
+    "uptimeDay": "99.50%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "91.56%",
+    "uptimeYear": "89.97%",
+    "time": 3553,
     "timeDay": 2389,
     "timeWeek": 2415,
     "timeMonth": 3085,
@@ -229,7 +232,8 @@
       "2026-12-12": 489,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 322
+      "2026-12-09": 322,
+      "2026-12-26": 7
     }
   },
   {
@@ -237,13 +241,13 @@
     "url": "https://my.mnu.edu.mv",
     "icon": "https://icons.duckduckgo.com/ip3/my.mnu.edu.mv.ico",
     "slug": "my-mnu-portal-existing-students-online-forms",
-    "status": "up",
+    "status": "down",
     "uptime": "97.61%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.58%",
+    "uptimeDay": "99.52%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "91.56%",
     "uptimeYear": "97.17%",
-    "time": 3495,
+    "time": 3497,
     "timeDay": 2905,
     "timeWeek": 2937,
     "timeMonth": 3574,
@@ -272,7 +276,8 @@
       "2026-12-12": 489,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 321
+      "2026-12-09": 321,
+      "2026-12-26": 7
     }
   },
   {
@@ -290,7 +295,7 @@
     "timeDay": 1064,
     "timeWeek": 1300,
     "timeMonth": 1506,
-    "timeYear": 2170,
+    "timeYear": 2165,
     "dailyMinutesDown": {
       "2026-01-01": 152,
       "2026-01-02": 122,
@@ -344,13 +349,13 @@
     "url": "https://portal.mnu.edu.mv",
     "icon": "https://icons.duckduckgo.com/ip3/portal.mnu.edu.mv.ico",
     "slug": "application-portal-new-students-registration",
-    "status": "up",
+    "status": "down",
     "uptime": "98.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.58%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "91.56%",
     "uptimeYear": "98.48%",
-    "time": 2086,
+    "time": 2087,
     "timeDay": 1314,
     "timeWeek": 1933,
     "timeMonth": 2071,
@@ -372,7 +377,8 @@
       "2026-12-12": 489,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 321
+      "2026-12-09": 321,
+      "2026-12-26": 7
     }
   },
   {
@@ -380,17 +386,17 @@
     "url": "https://helpdesk.mnu.edu.mv",
     "icon": "https://icons.duckduckgo.com/ip3/helpdesk.mnu.edu.mv.ico",
     "slug": "helpdesk",
-    "status": "up",
+    "status": "down",
     "uptime": "98.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.58%",
+    "uptimeDay": "99.58%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "91.56%",
     "uptimeYear": "98.87%",
-    "time": 2040,
-    "timeDay": 1230,
-    "timeWeek": 2301,
-    "timeMonth": 2132,
-    "timeYear": 2111,
+    "time": 2046,
+    "timeDay": 2507,
+    "timeWeek": 2486,
+    "timeMonth": 2185,
+    "timeYear": 2115,
     "dailyMinutesDown": {
       "2026-02-04": 121,
       "2026-02-03": 1,
@@ -409,7 +415,8 @@
       "2026-12-12": 489,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 320
+      "2026-12-09": 320,
+      "2026-12-26": 6
     }
   },
   {
@@ -417,10 +424,10 @@
     "url": "http://202.1.196.72:8080/sahara/opac/search/reset.do?SAMLResponse=&clientAlias=&time=&digest=&corporationAlias=mche",
     "icon": "https://icons.duckduckgo.com/ip3/202.1.196.72.ico",
     "slug": "library-opac",
-    "status": "up",
+    "status": "down",
     "uptime": "94.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "85.53%",
     "uptimeYear": "93.28%",
     "time": 1390,
@@ -480,7 +487,8 @@
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 316
+      "2026-12-09": 316,
+      "2026-12-26": 1
     }
   },
   {
@@ -489,11 +497,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/saruna.mnu.edu.mv.ico",
     "slug": "saruna",
     "status": "down",
-    "uptime": "79.77%",
+    "uptime": "79.74%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "71.47%",
+    "uptimeYear": "71.41%",
     "time": 8930,
     "timeDay": 0,
     "timeWeek": 0,
@@ -591,7 +599,7 @@
       "2026-10-17": 842,
       "2026-10-16": 1440,
       "2026-10-18": 222,
-      "2026-12-26": 302,
+      "2026-12-26": 636,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
